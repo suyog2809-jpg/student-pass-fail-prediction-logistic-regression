@@ -15,10 +15,10 @@
 
 | Deliverable | Absolute Path |
 |---|---|
-| **Primary Project Directory** | `/Users/suyog/Desktop/Purvaaa2/Student_Pass_Fail_Prediction_Logistic_Regression/` |
-| **Workspace Distribution ZIP** | `/Users/suyog/Desktop/Purvaaa2/Student_Pass_Fail_Prediction_Logistic_Regression.zip` |
-| **User Downloads Distribution ZIP** | `/Users/suyog/Downloads/Student_Pass_Fail_Prediction_Logistic_Regression.zip` |
-| **Reference Project 01 (Untouched)** | `/Users/suyog/Desktop/Purvaa/` |
+| **Primary Project Directory** | `Student_Pass_Fail_Prediction_Logistic_Regression/` |
+| **Workspace Distribution ZIP** | `Student_Pass_Fail_Prediction_Logistic_Regression.zip` (local archive, excluded from Git) |
+| **Secondary Backup ZIP** | Local Downloads directory (excluded from Git) |
+| **Reference Project 01 (Untouched)** | `student-marks-prediction-simple-linear-regression` |
 
 ---
 

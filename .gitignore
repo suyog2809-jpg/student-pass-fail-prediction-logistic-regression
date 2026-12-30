@@ -36,3 +36,6 @@ build/
 # Temporary
 *.tmp
 *.bak
+
+# Archives
+*.zip

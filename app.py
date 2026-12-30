@@ -948,10 +948,10 @@ elif nav_choice == "🔮 Student Result Prediction":
         st.markdown(f"""
         <div class="callout-info">
             <strong>📖 How Logistic Regression Computes This Prediction:</strong><br>
-            1. Features are standardized via z-score transformation ($z = \\frac{{x - \\mu}}{{\\sigma}}$) using parameters learned from training data.<br>
-            2. The model computes the linear combination (logit): $z = \\beta_0 + \\sum \\beta_j x_j$.<br>
-            3. The logit is passed into the sigmoid function $\\sigma(z) = \\frac{{1}}{{1 + e^{{-z}}}}$, generating an output strictly between 0 and 1.<br>
-            4. The classification rule compares the probability to the active threshold ({threshold:.2f}): if $P(\\text{{PASS}}) \\ge {threshold:.2f} \\implies$ <strong>PASS</strong>, else <strong>FAIL</strong>.<br><br>
+            1. Features are standardized via z-score transformation (<code>z = (x − μ) / σ</code>) using parameters learned from training data.<br>
+            2. The model computes the linear combination (logit): <code>z = β₀ + Σ βⱼxⱼ</code>.<br>
+            3. The logit is passed into the sigmoid function <code>σ(z) = 1 / (1 + e⁻ᶻ)</code>, generating an output strictly between 0 and 1.<br>
+            4. The classification rule compares the probability to the active threshold ({threshold:.2f}): if <code>P(PASS) ≥ {threshold:.2f}</code> → <strong>PASS</strong>, else <strong>FAIL</strong>.<br><br>
             <strong>⚙️ Decision Threshold Impact ({threshold:.2f}):</strong><br>
             {"You are utilizing the <strong>default balanced threshold (0.50)</strong>, giving equal weight to False Positive and False Negative risk." if threshold == 0.50 else f"You have selected a <strong>custom threshold ({threshold:.2f})</strong>. " + ("A higher threshold is conservative: it requires stronger statistical evidence to predict PASS, reducing false alarms at the cost of missing more passing students." if threshold > 0.50 else "A lower threshold is lenient: it flags more students as PASS, reducing false negative rate but increasing false positive risk.")}
             The underlying probabilities remain calibrated and constant; adjusting the threshold modifies only the decision boundary.
@@ -1297,18 +1297,20 @@ elif nav_choice == "🎯 Model Performance":
         fig_ap = go.Figure()
         fig_ap.add_trace(go.Bar(
             x=["FAIL (Class 0)", "PASS (Class 1)"],
-            y=[act_counts.get(0, 0), act_counts.get(1, 0)],
+            y=[int(act_counts.get(0, 0)), int(act_counts.get(1, 0))],
             name="Actual Outcomes",
             marker_color="#2563EB",
-            text_auto=True,
+            text=[str(int(act_counts.get(0, 0))), str(int(act_counts.get(1, 0)))],
+            textposition="auto",
             width=0.38,
         ))
         fig_ap.add_trace(go.Bar(
             x=["FAIL (Class 0)", "PASS (Class 1)"],
-            y=[pred_counts.get(0, 0), pred_counts.get(1, 0)],
+            y=[int(pred_counts.get(0, 0)), int(pred_counts.get(1, 0))],
             name="Model Predicted Outcomes",
             marker_color="#F59E0B",
-            text_auto=True,
+            text=[str(int(pred_counts.get(0, 0))), str(int(pred_counts.get(1, 0)))],
+            textposition="auto",
             width=0.38,
         ))
         fig_ap = apply_chart_theme(fig_ap, height=340)

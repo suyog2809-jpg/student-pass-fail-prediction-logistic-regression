@@ -32,7 +32,7 @@ The **Student Pass/Fail Prediction System** is a supervised machine learning web
 | **Package Installer** | `uv` 0.13.7 / `pip` 24.0+ |
 | **Streamlit Server Engine** | Uvicorn 0.54.0 / Streamlit 1.66.1 |
 | **Local Endpoint Verified** | `http://localhost:8503` (`HTTP 200 OK`) |
-| **Primary Project Directory** | `/Users/suyog/Desktop/Purvaaa2/Student_Pass_Fail_Prediction_Logistic_Regression` |
+| **Primary Project Directory** | Project Root (`Student_Pass_Fail_Prediction_Logistic_Regression/`) |
 
 ---
 
@@ -177,8 +177,8 @@ All source files, imports, and dependencies functioned correctly from the initia
 ## 11. Final ZIP Archive Deliverables
 
 - **Filename:** `Student_Pass_Fail_Prediction_Logistic_Regression.zip`
-- **Primary Location:** `/Users/suyog/Desktop/Purvaaa2/Student_Pass_Fail_Prediction_Logistic_Regression.zip`
-- **User Downloads Location:** `/Users/suyog/Downloads/Student_Pass_Fail_Prediction_Logistic_Regression.zip`
+- **Primary Location:** Local project archive (excluded from Git)
+- **Secondary Backup Location:** Local Downloads directory (excluded from Git)
 - **Contents (16 files):**
   - `app.py`
   - `generate_data.py`
